@@ -1,0 +1,16 @@
+name = "ikkok"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[[durable_objects.bindings]]
+name = "GAME_WORLD"
+class_name = "PvPServer"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PvPServer"]
+
+[[rules]]
+type = "Data"
+globs = ["**/*.gz"]
+fallthrough = true
